@@ -1,3 +1,12 @@
 Name:priya
 Branch:CSE
 CLG:MRIT
+phone:9019914158
+usn:4mu25cs097
+parents:poornima
+DOB:12-11-2007
+joining year:2025-2029
+bhavana:is a pig
+navya is a nayi
+my mother name is poornima
+my brother name is preetham
